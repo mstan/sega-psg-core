@@ -81,3 +81,20 @@ API extensions retained by the common provider. The source
 is licensed under PolyForm Noncommercial 1.0.0; donor additional permission grants
 are retained under `licenses/`. No retail images, audio captures, firmware or
 generated guest source are included.
+
+## Used by
+
+Public repositories that pin this core as a submodule today:
+
+- [segagenesisrecomp](https://github.com/mstan/segagenesisrecomp) — Sega Genesis / Mega Drive
+- [smsggrecomp](https://github.com/mstan/smsggrecomp) — Sega Master System / Game Gear
+
+---
+
+<p align="center">
+  <sub><b>R.A.I.D. — Retro AI Development</b> · a Discord for AI-assisted retro reverse-engineering, decomp &amp; recomp</sub>
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/Ad9BwSzctP"><img src=".github/raid-discord.png" alt="Join the Retro AI Development (R.A.I.D.) Discord" width="200"></a>
+</p>
